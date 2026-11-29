@@ -58,3 +58,10 @@ LATEST CHANGES
   Home > Utils: redesigned utility log (colour-coded water / electricity / gas cards on phones,
   full-width table on desktop, latest two months shown with a button for older months).
   Net Worth on phones: smaller "+ Add" button; the ... menu opens as a sheet that is always on screen.
+
+IMPORT TRADES (Net Worth > Equities > "Import trades & check your history")
+  Drop Trading 212 trade-confirmation PDFs (many at once), a Trading 212 history CSV, or a Degiro
+  Transactions CSV. Rows are previewed first; nothing changes until you press Import.
+  Imports go into the trade log only (holdings and cash are not changed).
+  Stock splits are applied to earlier trades from the "Stock splits" list.
+  degiro_closed_positions.csv (separate file) can be dropped in the same box.

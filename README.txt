@@ -65,3 +65,15 @@ IMPORT TRADES (Net Worth > Equities > "Import trades & check your history")
   Imports go into the trade log only (holdings and cash are not changed).
   Stock splits are applied to earlier trades from the "Stock splits" list.
   degiro_closed_positions.csv (separate file) can be dropped in the same box.
+
+IMPORTING TRADES (Net > Equities > "Import trades & check your history")
+  Drop Trading 212 trade-confirmation PDFs (many at once), a Trading 212 history CSV, or a Degiro
+  Transactions CSV. Review the preview, then Import. Imports go into the trade log only: holdings
+  and cash are not changed. Stock splits are handled in the "Stock splits" section.
+  degiro_closed_positions.csv (separate file) holds closed-position results read from screenshots.
+
+UPDATE (v11)
+  - Trading 212 sell confirmations: reads "Total Amount" correctly and uses Trading 212's own "Total result" as the realised profit.
+  - Net Worth remembers the tab you were on after a refresh; on phones the currency list shows only the symbol.
+  - Home > Utils: desktop card view (with cost-split bars and a monthly trend chart) plus a Table/Card toggle.
+  - New app icon.

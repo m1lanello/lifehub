@@ -77,3 +77,8 @@ UPDATE (v11)
   - Net Worth remembers the tab you were on after a refresh; on phones the currency list shows only the symbol.
   - Home > Utils: desktop card view (with cost-split bars and a monthly trend chart) plus a Table/Card toggle.
   - New app icon.
+
+ICON FILES (v12)
+  The icons now have new file names (icons/hub-*.png) so old cached copies can never be served.
+  Upload the whole icons folder together with index.html, sw.js and manifest.webmanifest.
+  Check: open  YOUR-SITE/icons/hub-512.png  in a browser. You should see the four-tile icon.

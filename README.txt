@@ -82,3 +82,10 @@ ICON FILES (v12)
   The icons now have new file names (icons/hub-*.png) so old cached copies can never be served.
   Upload the whole icons folder together with index.html, sw.js and manifest.webmanifest.
   Check: open  YOUR-SITE/icons/hub-512.png  in a browser. You should see the four-tile icon.
+
+UPDATE (v13)
+  - Net > Equities: trade log now has search, filters, paging and Edit; stock names are saved with trades.
+  - Click a flagged position ("Review ->") to see its problem log: every trade with the running share count after splits,
+    likely causes and one-click fixes (already-adjusted trades, duplicates, missing buys / sells).
+  - Import shows an audit (rows read / ready / skipped and why) and fills Degiro tickers from the ISIN.
+  - Trading 212 PDFs of any size are read (fixes the Nike PDF). Open positions show P/L in dollars and euros.

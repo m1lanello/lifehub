@@ -1,6 +1,6 @@
 /* Life Hub service worker: makes the app load offline.
    Bump VERSION whenever you upload a new index.html so phones pick it up. */
-const VERSION = 'lifehub-v13';
+const VERSION = 'lifehub-v14';
 const SHELL = ['./', './index.html', './manifest.webmanifest?v=12',
   './icons/hub-192.png', './icons/hub-512.png', './icons/hub-maskable-512.png', './icons/hub-apple-180.png'];
 

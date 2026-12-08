@@ -89,3 +89,11 @@ UPDATE (v13)
     likely causes and one-click fixes (already-adjusted trades, duplicates, missing buys / sells).
   - Import shows an audit (rows read / ready / skipped and why) and fills Degiro tickers from the ISIN.
   - Trading 212 PDFs of any size are read (fixes the Nike PDF). Open positions show P/L in dollars and euros.
+
+UPDATE (v14) - Degiro files
+  Net > Equities > Import: drop BOTH Degiro files (Account statement and Transactions CSV) at once.
+  - Transactions: Degiro's own split and listing-change rows are recognised and no longer counted as trades
+    (this was the cause of the wrong GOOG / GOOGL totals); free shares (spin-offs) are kept; wrapped names are joined.
+  - Account statement: dividends (net of tax, in EUR), deposits and withdrawals, splits. Fees and interest are summarised.
+  - Performance shows a "Degiro account" card (money in, money out, worth now).
+  - Already imported the old way? Open the flagged GOOGL row and press "Remove them (keeps the split)".

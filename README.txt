@@ -97,3 +97,10 @@ UPDATE (v14) - Degiro files
   - Account statement: dividends (net of tax, in EUR), deposits and withdrawals, splits. Fees and interest are summarised.
   - Performance shows a "Degiro account" card (money in, money out, worth now).
   - Already imported the old way? Open the flagged GOOGL row and press "Remove them (keeps the split)".
+
+UPDATE (v15) - Dividends, tax and fees
+  Net > Equities > Trade Log:
+  - Add dividends, returns of capital and free (spin-off / bonus) shares by hand; the list now shows dividends too, with Gross, Tax withheld and Net, and totals for whatever you filter.
+  - Dividends can be edited (amounts, broker, type). Import preview: pick the broker per row or for all rows.
+  - Performance: Fees paid now includes Degiro connection fees and ADR fees (interest shown separately), and a table of dividends and tax withheld by year and country with CSV export for your tax return.
+  - Degiro dividend total is now net of tax reversals and ADR fees, at Degiro's real dollars-to-euro rates.
